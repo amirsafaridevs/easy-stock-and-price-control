@@ -50,4 +50,5 @@ class App extends AbstractSingleton
         $this->application->boot();
     }
 
+    
 }
