@@ -1,0 +1,19 @@
+{
+    "name": "safari/easy-stock-and-price-control",
+    "description": "Easy Stock and Price Control is a lightweight WordPress plugin that allows administrators to quickly manage product stock levels and prices from a single, clean interface - without unnecessary complexity.",
+    "autoload": {
+        "psr-4": {
+            "EasyStockAndPriceControl\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Amir Safari",
+            "email": "amir.safari.dev@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "require": {}
+}
